@@ -12,7 +12,7 @@ const rates = {
     GBP: { EUR: 1.86, NGN:1950, USD:2.30, DIN: 1400, GBP: 1},
     DIN: { EUR: 2.86, NGN:2600, GBP:0.95, USD: 1200, DIN: 1},
     NGN: { EUR: 0.40, USD:0.60, GBP:0.20, DIN: 0.18, NGN: 1},
-}
+};
 
 function convertCurrency() {
     const amountVal = parseFloat(amountInput.value) || 0;
@@ -20,19 +20,30 @@ function convertCurrency() {
     const to = toCurrency.value.toUpperCase();
 
     
+if (!amountVal || amountVal <= 0){
+    resultBox.innerText = 'Enter an amount';
+    return
+}
+
+    
     if (rates[from] && rates[to]) {
     const rate = rates[fromCurrency.value][toCurrency.value];
     console.log(amountVal);
+
+
+
     const convertedAmount = amountVal * rate;
 
     rateText.textContent = `1 ${from} = ${rate} ${to}`;
     resultBox.textContent = `${convertedAmount.toFixed(2)} ${to}`;
 } else {
     resultBox.textContent = `0.00`;
+};
+
+
+
 }
 
-if (amountVal )
-}
 amountInput.addEventListener('input', function (event){
     convertCurrency();
 });

@@ -108,11 +108,11 @@ body{
     text-align: center;
     padding: 25px;
 }
-.result-container .rate-text p{
-    color: #aab1cc;
+.result-container .rate-text{
+    color: #0f192f;
     font-size: 0.95rem;
 }
-.result-container .result-box h2{
+.result-container .result-box{
     margin-top: 12px;
     color: white;
     font-size: 2.4rem;
@@ -127,4 +127,5 @@ body{
 .amount{
     color: white;
 }
+
 
