@@ -60,9 +60,9 @@ swapBtn.addEventListener('click', () =>{
    const temp =fromCurrency.value;
    fromCurrency.value = toCurrency.value;
    toCurrency.value = temp
-   
+   convertCurrency();
 });
-convertCurrency();
+
 
 // //Real conversion
 // amountInput.addEventListener("input", convertCurrency);
